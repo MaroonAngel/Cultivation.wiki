@@ -21,8 +21,8 @@ Tier 2 crops:
 - Growthpod
 
 ## Tier 3: Rich Seedlings
-Filled with nutrients and minerals, Rich Seedlings craft into valuable crops. They can be crafted from Lush Seedlings, Niter dust, and Growth/Magma cores. <br>
-<img src="https://i.imgur.com/rm2PLFX.png" width="500">
+Filled with nutrients and minerals, Rich Seedlings craft into valuable crops. They can be crafted from Lush Seedlings, Niter dust, and Growth/Magma cores, or any Tier 3 seeds. <br>
+<img src="https://i.imgur.com/l2U0Hcj.png" width="500">
 <br>
 Tier 3 crops:
 - Gemtree
