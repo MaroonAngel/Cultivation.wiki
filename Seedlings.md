@@ -27,3 +27,36 @@ Filled with nutrients and minerals, Rich Seedlings craft into valuable crops. Th
 Tier 3 crops:
 - Gemtree
 - Crystalis
+
+# Nether Seedlings
+Once you've achieved Tier 3 seeds, the next step to progressing in Cultivation is to enter the nether. You'll need to find some soul sand/soil and a crimson or warped forest to make Soul Seedlings, which allow you to create nether crops. 
+
+# Nether Tier 1: Soul Seedlings
+Can be crafted from soul sand/soil, and crimson/warped roots, and allow you to craft your first nether seeds. <br>
+<img src="https://i.imgur.com/5qZbo3g.png" width="500">
+<img src="https://i.imgur.com/YF6tNjy.png" width="500">
+<br>
+Nether Tier 1 crops:
+- Piglin's Bounty
+- Quartzglass
+
+# Nether Tier 2: Glowing Seedlings
+Glowing Seedlings can be crafted from Soul Seedlings, shroomlights, and glowstone. <br>
+<img src="https://i.imgur.com/Y58wKyv.png" width="500">
+<img src="https://i.imgur.com/YF6tNjy.png" width="500">
+<br>
+Nether Tier 2 crops:
+- Blazehearth
+
+
+
+# Nether Tier 3: Bejeweled Seedlings
+Bejeweled Seedlings can be crafted from Glowing Seedlings, and some valuables from the Overworld. (may change in the future)
+<br>
+<img src="https://i.imgur.com/5qZbo3g.png" width="500">
+<img src="https://i.imgur.com/ddmpTJd.png" width="500">
+<br>
+Nether Tier 3 crops (\*\*NOT IMPLEMENTED YET**):
+- Starfruit
+- Darkrelic
+
