@@ -24,8 +24,8 @@ Filled with nutrients and minerals, Rich Seedlings craft into valuable crops. Th
 <img src="https://i.imgur.com/l2U0Hcj.png" width="500">
 <br>
 Tier 3 crops:
-- Gemtree
-- Crystalis
+- [Gemtree](https://github.com/MaroonAngel/Cultivation/wiki/Gemtree)
+- [Crystalis](https://github.com/MaroonAngel/Cultivation/wiki/Crystalis)
 
 # Nether Seedlings
 Once you've achieved Tier 3 seeds, the next step to progressing in Cultivation is to enter the nether. You'll need to find some soul sand/soil and a crimson or warped forest to make Soul Seedlings, which allow you to create nether crops. 
