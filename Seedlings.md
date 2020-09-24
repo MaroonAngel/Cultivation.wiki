@@ -18,7 +18,7 @@ Lush Seedlings can be crafted from Basic Seedlings, and gold and iron dusts from
 Tier 2 crops:
 - [Raingrass](https://github.com/MaroonAngel/Cultivation/wiki/Raingrass)
 - [Volcapod / Grovepod](https://github.com/MaroonAngel/Cultivation/wiki/Volcapod-&-Grovepod)
-- Slimedrop
+- [Slimedrop](https://github.com/MaroonAngel/Cultivation/wiki/Slimedrop)
 
 ## Tier 3: Rich Seedlings
 Filled with nutrients and minerals, Rich Seedlings craft into valuable crops. They can be crafted from Lush Seedlings, Niter dust, and Growth/Magma cores, or any Tier 3 seeds. <br>
