@@ -11,4 +11,5 @@ Next:
 - [Seedlings](https://github.com/MaroonAngel/Cultivation/wiki/Seedlings)
 - [Ironleaf](https://github.com/MaroonAngel/Cultivation/wiki/Ironleaf)
 - [Cotton](https://github.com/MaroonAngel/Cultivation/wiki/Cotton)
-- Food
+- [Food](https://github.com/MaroonAngel/Cultivation/wiki/Food)
+- [Watering Cans](https://github.com/MaroonAngel/Cultivation/wiki/Watering-Cans)
