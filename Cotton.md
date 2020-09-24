@@ -3,4 +3,4 @@
 <img src="https://i.imgur.com/dsDzevB.png" width="150">
 
 # Recipes
-<img src="https://i.imgur.com/g1RdcUG.png" width="150">
+<img src="https://i.imgur.com/g1RdcUG.png" width="500">
