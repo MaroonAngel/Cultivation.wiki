@@ -56,7 +56,7 @@ Bejeweled Seedlings can be crafted from Glowing Seedlings, and some valuables fr
 <img src="https://i.imgur.com/5qZbo3g.png" width="500">
 <img src="https://i.imgur.com/ddmpTJd.png" width="500">
 <br>
-Nether Tier 3 crops (\*\*NOT IMPLEMENTED YET**):
+Nether Tier 3 crops (**NOT IMPLEMENTED YET**):
 - Starfruit
 - Darkrelic
 
