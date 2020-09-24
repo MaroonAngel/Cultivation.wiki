@@ -37,15 +37,15 @@ Can be crafted from soul sand/soil, and crimson/warped roots, and allow you to c
 <img src="https://i.imgur.com/YF6tNjy.png" width="500">
 <br>
 Nether Tier 1 crops:
-- Piglin's Bounty
-- Quartzglass
+- [Piglin's Bounty](https://github.com/MaroonAngel/Cultivation/wiki/Piglin's-Bounty)
+- [Quartzglass](https://github.com/MaroonAngel/Cultivation/wiki/Quartzglass)
 
 # Nether Tier 2: Glowing Seedlings
 Glowing Seedlings can be crafted from Soul Seedlings, shroomlights, and glowstone. <br>
 <img src="https://i.imgur.com/Y58wKyv.png" width="500">
 <br>
 Nether Tier 2 crops:
-- Blazehearth
+- [Blazehearth](https://github.com/MaroonAngel/Cultivation/wiki/Blazehearth)
 
 
 
