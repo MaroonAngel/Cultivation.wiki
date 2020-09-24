@@ -3,8 +3,7 @@ To get started in Cultivation, just break a bunch of grass like you normally wou
 Eventually, you'll be able to craft Lush Seedlings, which allow you to make Tier 2 seeds. 
 
 Next:
+- [Seedlings](https://github.com/MaroonAngel/Cultivation/wiki/Seedlings)
 - [Ironleaf](https://github.com/MaroonAngel/Cultivation/wiki/Ironleaf)
-- Cotton
-- Lush Seedlings
-- Seedlings
+- [Cotton](https://github.com/MaroonAngel/Cultivation/wiki/Cotton)
 - Food
