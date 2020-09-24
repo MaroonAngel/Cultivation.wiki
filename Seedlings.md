@@ -8,8 +8,8 @@ Basic Seedlings can be found in grass in the Overworld. You can also craft them 
 <img src="https://i.imgur.com/tSEEcCq.png" width="500">
 <br>
 Tier 1 crops:
-- Ironleaf
-- Cotton
+- [Ironleaf](https://github.com/MaroonAngel/Cultivation/wiki/Ironleaf)
+- [Cotton](https://github.com/MaroonAngel/Cultivation/wiki/Cotton)
 
 ## Tier 2: Lush Seedlings
 Lush Seedlings can be crafted from Basic Seedlings, and gold and iron dusts from Ironleaf crops. They can also be crafted from any Tier 2 plant seeds. <br>
