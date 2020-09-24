@@ -12,7 +12,10 @@
 <img src="https://i.imgur.com/DgdGpNe.png" width="400">
 <br>
 <img src="https://i.imgur.com/DgdGpNe.png" width="400">
-<img src="https://i.imgur.com/Fm8kaQx.png" width="400" alt="Lush Seedlings">
+
+You can use these to craft Basic Seedlings into the Tier 2 Lush Seedlings:
+<br>
+<img src="https://i.imgur.com/Fm8kaQx.png" width="400">
 
 
 
