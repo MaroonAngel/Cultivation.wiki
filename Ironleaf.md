@@ -4,10 +4,15 @@
 
 # Recipes
 
-<img src="" width="250">
-<img src="" width="250">
-<img src="" width="250">
-<img src="" width="250">
+<img src="https://i.imgur.com/shtRZ1x.png" width="400">
+<img src="https://i.imgur.com/RtnFxFu.png" width="400">
+<br>
+
+<img src="https://i.imgur.com/WLUMSM0.png" width="400">
+<img src="https://i.imgur.com/DgdGpNe.png" width="400">
+<br>
+<img src="https://i.imgur.com/DgdGpNe.png" width="400">
+<img src="https://i.imgur.com/Fm8kaQx.png" width="400" alt="Lush Seedlings">
 
 
 
