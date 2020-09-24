@@ -43,7 +43,6 @@ Nether Tier 1 crops:
 # Nether Tier 2: Glowing Seedlings
 Glowing Seedlings can be crafted from Soul Seedlings, shroomlights, and glowstone. <br>
 <img src="https://i.imgur.com/Y58wKyv.png" width="500">
-<img src="https://i.imgur.com/YF6tNjy.png" width="500">
 <br>
 Nether Tier 2 crops:
 - Blazehearth
@@ -53,7 +52,6 @@ Nether Tier 2 crops:
 # Nether Tier 3: Bejeweled Seedlings
 Bejeweled Seedlings can be crafted from Glowing Seedlings, and some valuables from the Overworld. (may change in the future)
 <br>
-<img src="https://i.imgur.com/5qZbo3g.png" width="500">
 <img src="https://i.imgur.com/ddmpTJd.png" width="500">
 <br>
 Nether Tier 3 crops (**NOT IMPLEMENTED YET**):
