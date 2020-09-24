@@ -11,7 +11,7 @@
 <img src="https://i.imgur.com/WLUMSM0.png" width="400">
 <img src="https://i.imgur.com/DgdGpNe.png" width="400">
 <br>
-<img src="https://i.imgur.com/DgdGpNe.png" width="400">
+
 
 You can use these to craft Basic Seedlings into the Tier 2 [Lush Seedlings](https://github.com/MaroonAngel/Cultivation/wiki/Seedlings#tier-2-lush-seedlings):
 <br>
